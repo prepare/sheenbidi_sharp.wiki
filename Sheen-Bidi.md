@@ -71,5 +71,5 @@ Here is a simple example that shows the usage of SheenBidi.
 
 
 
-Last edited Nov 27, 2014 at 8:08 PM by @mta452, version 2
+Last edited Nov 27, 2014 at 8:08 PM by @mta452(https://github.com/mta452), version 2
 
